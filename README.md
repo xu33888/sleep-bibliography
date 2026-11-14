@@ -83,6 +83,16 @@ git push
 
 生成是**幂等**的：数据没变时重复执行，`papers.json` 的 SHA-256 不变，git 不会产生空提交噪音。
 
+## 引用
+
+在论文、课程作业或文章里用到这份索引时，请引用数据集本身（引用具体论文时仍请引用论文原文）：
+
+> 霁川. (2026). 睡眠机制知识库：174 篇睡眠研究文献的中文书目索引与摘要要点（1976–2026）(v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24215445
+
+- **版本 DOI**（推荐，固定指向 v1.0.0）：`10.5281/zenodo.24215445`
+- **概念 DOI**（始终指向最新版本）：`10.5281/zenodo.24215444`
+- 机器可读的引用信息见 [`CITATION.cff`](CITATION.cff)
+
 ## 许可
 
 - **编译成果与中文文字**（`title_cn`、`summary_cn`、`significance_cn`、`tags`、归类）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh)，转载或再分发请注明来源。许可全文见 [`LICENSE`](LICENSE)，署名方式与例外条款见 [`NOTICE.md`](NOTICE.md)。

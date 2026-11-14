@@ -6,12 +6,20 @@ abstract: >-
   按 10 个机制主题归类，并标注证据强度与已知局限。
 authors:
   - family-names: 霁川
-    name: 霁川
     website: "https://sleeplens.cn"
 version: 1.0.0
-date-released: 2026-11-11
+date-released: "2026-11-14"
 license: CC-BY-4.0
-repository-code: "https://sleeplens.cn"
+doi: "10.5281/zenodo.24215445"
+url: "https://zenodo.org/records/24215445"
+repository-code: "https://github.com/xu33888/sleep-bibliography"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24215445"
+    description: "Zenodo 归档版本 v1.0.0"
+  - type: url
+    value: "https://sleeplens.cn"
+    description: "配套中文解读站点"
 keywords:
   - sleep
   - sleep research
