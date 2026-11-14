@@ -85,7 +85,7 @@ git push
 
 ## 许可
 
-- **编译成果与中文文字**（`title_cn`、`summary_cn`、`significance_cn`、`tags`、归类）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh)，转载或再分发请注明来源。
+- **编译成果与中文文字**（`title_cn`、`summary_cn`、`significance_cn`、`tags`、归类）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh)，转载或再分发请注明来源。许可全文见 [`LICENSE`](LICENSE)，署名方式与例外条款见 [`NOTICE.md`](NOTICE.md)。
 - **原始文献的元数据**（标题原文、作者、期刊、DOI、PMID）属于客观书目事实，版权归各出版方所有；本仓库不包含任何原文全文。
 - 引用原始论文时，请引用论文本身，而不是本仓库。
 
